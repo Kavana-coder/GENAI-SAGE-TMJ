@@ -265,7 +265,7 @@ It is not intended for medical diagnosis or treatment.
 
 ---
 
-## 👩‍💻 Author
+## 👩‍💻 Authors
 
 **Kavana H**
 **Karanam Sumedha**
