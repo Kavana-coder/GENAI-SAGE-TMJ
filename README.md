@@ -1,14 +1,14 @@
-# 🧠 TMJ-OA Risk Prediction using Survival Analysis, RAG & Generative AI
+#  TMJ-OA Risk Prediction using Survival Analysis, RAG & Generative AI
 
-## 🚀 Overview
+##  Overview
 
 This project presents an **intelligent AI system for predicting the progression risk of Temporomandibular Joint Osteoarthritis (TMJ-OA)** using a combination of:
 
-* 📊 Survival Analysis (Cox Model)
-* 🧠 Explainable AI (feature contributions)
-* 🔎 Retrieval-Augmented Generation (RAG)
-* ✨ Generative AI explanations
-* ⚙️ Agent-based pipeline
+*  Survival Analysis (Cox Model)
+*  Explainable AI (feature contributions)
+*  Retrieval-Augmented Generation (RAG)
+*  Generative AI explanations
+*  Agent-based pipeline
 
 Unlike traditional models, this system not only predicts **risk** but also explains **why the risk exists** and supports it with **relevant medical evidence**.
 
